@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>JSON Server CRUD</title>
+
+  <style>
+    .deleted {
+      text-decoration: line-through;
+      color: gray;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Posts</h2>
+
+  <input id="title" placeholder="Post title">
+  <input id="views" type="number" placeholder="Views">
+  <button onclick="createPost()">Add Post</button>
+
+  <ul id="postList"></ul>
+
+  <hr>
+
+  <h2>Comments</h2>
+
+  <input id="commentText" placeholder="Comment text">
+  <input id="commentPostId" placeholder="Post ID">
+  <button onclick="createComment()">Add Comment</button>
+
+  <ul id="commentList"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>
